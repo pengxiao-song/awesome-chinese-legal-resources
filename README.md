@@ -27,7 +27,7 @@
 - [法律罪名预测与机器问答 @liuhuanyong](https://github.com/liuhuanyong/CrimeKgAssitant)：包括罪名知识图谱、20w 法务问答数据等
 - [法律条文知识抽取 @liuhuanyong](https://github.com/liuhuanyong/LawCrimeMining)：包括法律裁判文书和犯罪案例
 - [中国法律手册 @LawRefBook](https://github.com/LawRefBook/Laws)：收集各类法律法规、部门规章案例等
-- [中国法律法规与案例结构化语料库 @lttxzmj](https://github.com/lttxzmj/chinese-law-corpus)：412 部现行有效法律与司法解释逐条结构化 JSON（26k+ 条，带效力状态与施行日期），278 件最高法指导性案例、445 件公报案例文书，CC0 可商用，持续维护
+- [中国法律法规与案例结构化语料库 @lttxzmj](https://github.com/lttxzmj/chinese-law-corpus)：500+ 部现行法律、司法解释与行政法规逐条结构化 JSON（30k+ 条，带效力状态与施行日期），278 件最高法指导性案例、445 件公报案例文书，CC0 可商用，持续维护
 
 ### 法律咨询网站
 

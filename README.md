@@ -33,6 +33,12 @@
 - [华律网](https://www.66law.cn/)、[找法网](https://www.findlaw.cn/)、[大律](https://www.dalvlaw.com/)、[好律师网](https://www.haolvshi.com.cn/)、[问法网](https://m.51wf.cn/)：提供法律咨询等服务
 - [Flssw](https://flssw.com/index.html)：提供法律咨询、法律新闻、案例分析等服务
 
+### 开源法律实务工具
+
+- [legal-redactor @qwertyzhu](https://github.com/qwertyzhu/legal-redactor)：中国法律文书本地离线脱敏助手（DOCX/PDF/扫描件原格式输出，支持给 AI 前激进去标识与提交法院前选择性脱敏双模式、整枚公章遮挡及纯浏览器免安装版）
+- [cn-lawyer-ai-toolbox @qwertyzhu](https://github.com/qwertyzhu/cn-lawyer-ai-toolbox)：离线优先中国律师 AI 工具箱 PWA（113 份最高法要素式示范文本转写导出 Word/ZIP + 9,049 条离线法典 + 全国 31 省律师费报价）
+- [ipc-jurisdiction @qwertyzhu](https://github.com/qwertyzhu/ipc-jurisdiction)：信息网络传播权纠纷一审管辖判定引擎（覆盖全国 31 省 570 家知产集中管辖法院本地查表）
+
 ### 其它
 
 - [刑法最新罪名一览表](http://www.zuiming.net/51.html)：记录2021年最新刑法罪名
